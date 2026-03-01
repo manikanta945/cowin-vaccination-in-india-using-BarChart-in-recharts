@@ -1,0 +1,11 @@
+/* Write your CSS here */
+.mid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.color1 {
+  background-color: #1c1c2b;
+  padding: 20px;
+}
